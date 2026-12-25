@@ -32,16 +32,15 @@
 
 ## 路径配置
 
-默认面向项目 fat04 主机：
+本公开版**不含任何主机专属默认路径**，须显式指定发布包与数据库位置：
 
 ```bash
-R=/datapool/bioinfo/lijr/project/20190514_MLST/result2612
-export HAPMLST_HOME="$R/17_hapMLST_final_2093e753_20261225/hapMLST_2093e753"
-export HAPMLST_DB_ROOT="$R/02_reference_DB/hapMLST_DB"
-export SKILL="$R/skills/hapmlst"
+export HAPMLST_HOME="/path/to/hapMLST_2093e753"
+export HAPMLST_DB_ROOT="/path/to/hapMLST_DB"
+export SKILL="/path/to/skills/hapmlst"
 ```
 
-其他主机可用 `HAPMLST_HOME`、`HAPMLST_DB_ROOT` 环境变量，或向包装器传 `--release`、`--db-root` 覆盖。`HAPMLST_DB_ROOT` 应指向包含各方案目录的父目录；`db/Strain` 下的建库归档与旧 `b62.py` CLI 属于其他用途。
+也可向包装器直接传 `--release`、`--db-root` 覆盖环境变量。`HAPMLST_HOME` 指向含 `VERSION`、`SHA256SUMS`、`B62` 的发布包目录；`HAPMLST_DB_ROOT` 指向包含各方案目录的父目录；`db/Strain` 下的建库归档与旧 `b62.py` CLI 属于其他用途。仅做发布包校验时 `--verify-release` 不需要数据库路径。
 
 ## 快速使用
 

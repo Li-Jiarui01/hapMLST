@@ -15,9 +15,6 @@ TAG = "readlink-rc2-open-20261223"
 VERSION = "2093e753c259ce9497277205e675fe68332975f6"
 LOCK = "1c23f4124b96f8b0bee559bdae5d42c367bbb5021c42352073df85e7fed3780b"
 PACKAGE = "hapMLST_2093e753"
-BASE = Path("/datapool/bioinfo/lijr/project/20190514_MLST/result2612")
-REMOTE = BASE / "17_hapMLST_final_2093e753_20261225" / PACKAGE
-DB = BASE / "02_reference_DB/hapMLST_DB"
 ALIASES = dict(ecoli8="Escherichia_coli", kox="Klebsiella_oxytoca",
                pae="Pseudomonas_aeruginosa", sen="Salmonella_enterica",
                sep="Staphylococcus_epidermidis", smit="Streptococcus_mitis")
@@ -83,10 +80,15 @@ def options():
     a = p.parse_args()
     if a.release is None:
         local = Path.cwd()
-        a.release = next((d for d in (local, local / PACKAGE, REMOTE)
-                          if (d / "B62/readlink_call.py").is_file()), REMOTE)
+        a.release = next((d for d in (local, local / PACKAGE)
+                          if (d / "B62/readlink_call.py").is_file()), None)
+        if a.release is None:
+            p.error("Set HAPMLST_HOME or pass --release to locate the hapMLST release")
     a.release = a.release.resolve()
-    a.db_root = (a.db_root or DB).resolve()
+    if a.db_root is not None:
+        a.db_root = a.db_root.resolve()
+    elif not a.verify_release:
+        p.error("Set HAPMLST_DB_ROOT or pass --db-root to locate the scheme database")
     single = any(x is not None for x in (a.sample, a.species, a.bam, a.fastq))
     if a.verify_release:
         if single or a.manifest or a.check or a.out_dir:

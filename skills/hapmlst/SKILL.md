@@ -30,15 +30,14 @@ Use the frozen distribution `hapMLST_2093e753` with tag `readlink-rc2-open-20261
 
 Use Linux with Python, NumPy, SciPy, pysam and threadpoolctl as recorded in the release's `requirements.txt`. Paired reads also require BWA and SAMtools. Use the same Python interpreter for the helper and caller. Run on the host containing the data. Keep sample identifiers, absolute paths and run logs private.
 
-On the project's fat04 host use the defaults below. Elsewhere set `HAPMLST_HOME` and `HAPMLST_DB_ROOT` or pass `--release` and `--db-root`. The release path must contain VERSION, SHA256SUMS and B62. Pass the database parent containing the scheme directories. The build archive under db/Strain and the legacy b62.py CLI serve other purposes.
+Set `HAPMLST_HOME` and `HAPMLST_DB_ROOT` explicitly, or pass `--release` and `--db-root`. The release path must contain VERSION, SHA256SUMS and B62. Pass the database parent containing the scheme directories. The build archive under db/Strain and the legacy b62.py CLI serve other purposes. No host-specific default paths are bundled with this public distribution.
 
 ```bash
-R=/datapool/bioinfo/lijr/project/20190514_MLST/result2612
-export HAPMLST_HOME="$R/17_hapMLST_final_2093e753_20261225/hapMLST_2093e753"
-export HAPMLST_DB_ROOT="$R/02_reference_DB/hapMLST_DB"
+export HAPMLST_HOME="/path/to/hapMLST_2093e753"
+export HAPMLST_DB_ROOT="/path/to/hapMLST_DB"
 ```
 
-Set `SKILL` to the directory containing this SKILL.md. On fat04 use `SKILL="$R/skills/hapmlst"`. Replace the input and output variables below with actual paths. Use a fresh output directory for each execution. Prefer `auto` and its frozen weights. Use `--mode fixed` or `--mode linked` only for an explicit branch comparison. Do not pass historical scope, weighted or training options.
+Set `SKILL` to the directory containing this SKILL.md. Replace the input and output variables below with actual paths. Use a fresh output directory for each execution. Prefer `auto` and its frozen weights. Use `--mode fixed` or `--mode linked` only for an explicit branch comparison. Do not pass historical scope, weighted or training options.
 
 ## Run the requested task
 
