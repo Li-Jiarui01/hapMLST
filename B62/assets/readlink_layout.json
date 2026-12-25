@@ -1,0 +1,42 @@
+{
+  "Escherichia_coli": {
+    "all_ST.pos": "0f55240aacb78815376a2cdc836a6606473f4f754cf7e3bcd78a244564bcb4ad",
+    "gene_directions.tsv": "7d2477a080888f6addc465cea6df7e9800eb6cc34418debb68fb711183d34d92"
+  },
+  "Klebsiella_oxytoca": {
+    "all_ST.pos": "a4f997ad23fb0aa51c14277c9db049da206516465a870b015d7b83ae775c43df",
+    "gene_directions.tsv": "892d400a10de77b87277964e21ec409db118a1c22bb71bfaf9b3d629ba23f2f9"
+  },
+  "Pseudomonas_aeruginosa": {
+    "all_ST.pos": "723a5d6bed01a5f541f5c26bc5a11719d0fefbcdce164808e8a15d39e94682c0",
+    "gene_directions.tsv": "397e2cc2a3227dd3a4cf79299c74aea9054d7f871f2e589fd7661f08f07ec05b"
+  },
+  "Salmonella_enterica": {
+    "all_ST.pos": "d2385947ea363a26840eb47f73da2fdf621aab5795a3e91a4809fca9564c821a",
+    "gene_directions.tsv": "7589358f990231e67492dff2ac61a9166ad930f1638995224de2d621491bd15e"
+  },
+  "Staphylococcus_epidermidis": {
+    "all_ST.pos": "21774f9e29864c54e759bd16395287d0bb63ba28a32025f190b9c099c77489c1",
+    "gene_directions.tsv": "e2bba8d3f4afca15469f87a26ee06df5581bcdf2f8432a0a8d0805124e0897f6"
+  },
+  "Streptococcus_mitis": {
+    "all_ST.pos": "67515be0576bb94fcf51eceeb13bf0344be84c2c5b59722af19dee0d0e10d573",
+    "gene_directions.tsv": "38e9d5a24e9cd3879ed715f14a4bd389dcb294e2fbb82efd56d01b1e2a6785ce"
+  },
+  "ecoli": {
+    "all_ST.pos": "8112031dda7037616579b4db765b905acfbcfe2743886055b1aab839f0a5760a",
+    "gene_directions.tsv": "50675c25c15e78b7244740e1c929587d57fc19f0da6edf9e3a83b5251e094187"
+  },
+  "efae": {
+    "all_ST.pos": "07106efe5cf341b4e7faf955102564f53a2b52f261a345eba4dd33803264fa33",
+    "gene_directions.tsv": "a57bb2711cc4da450c876df3bedef3d79a3284bd4db65719fa0ac899c26c5cb8"
+  },
+  "kpn": {
+    "all_ST.pos": "f11813ac6d85cd71de2dc03a16f67f085d9630a97526686181961e51f960a0a9",
+    "gene_directions.tsv": "0b33331f6f4db7930542a3b0f986c201e6d8267bf052131af388888421784194"
+  },
+  "sau": {
+    "all_ST.pos": "b161acb078c79d96fc4371b541d6bff48a10735dcfd2b4e8b091964438a29435",
+    "gene_directions.tsv": "e3a0332d4286b36aa3b72cc2e49e1cb5a08578be883183776359e6ad5519e515"
+  }
+}

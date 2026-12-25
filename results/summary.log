@@ -1,0 +1,11 @@
+PASS identical original output fields 3195 rows
+cv all all auto F1 -0.0054129 -0.0085195 -0.0022088 4000
+cv all all auto TV 0.0041597 0.0014505 0.0069412 4000
+cv all all auto exact -0.0053121 -0.0119575 0.001324 4000
+cv all all auto joint05 -0.0048694 -0.0106243 0.0008826 4000
+cv all all auto minor_hit -0.022 -0.0395833 -0.0058815 4000
+test all all auto F1 -0.0078222 -0.0117167 -0.0039603 4000
+test all all auto TV 0.0078088 0.0043766 0.0112719 4000
+test all all auto exact -0.0194444 -0.0315107 -0.0083179 4000
+test all all auto joint05 -0.0185185 -0.0297695 -0.007421 4000
+test all all auto minor_hit -0.025 -0.0543933 0.0 4000

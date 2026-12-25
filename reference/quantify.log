@@ -1,0 +1,8 @@
+holdout ecoli 1980
+holdout efae 3480
+holdout kpn 4980
+holdout sau 6480
+cv ecoli 4560
+cv efae 7560
+cv kpn 10560
+cv sau 13554

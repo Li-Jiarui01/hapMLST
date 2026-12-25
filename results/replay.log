@@ -1,0 +1,11 @@
+0
+150
+300
+450
+600
+750
+900
+1050
+test 1080 Counter({'fixed': 1030, 'linked': 50}) Counter({'ambiguous': 543, 'estimated': 528, 'partial': 9}) 0.4676
+fastq 95 Counter({'fixed': 55, 'linked': 40}) Counter({'estimated': 48, 'ambiguous': 47}) 0.4162
+PASS 1175

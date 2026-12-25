@@ -1,0 +1,36 @@
+{
+  "alpha": 1.0,
+  "weight": 1.0,
+  "n_train": 1151,
+  "n_test": 1080,
+  "features": [
+    "soft",
+    "competitive",
+    "mismatch",
+    "unique_best",
+    "strict",
+    "em_mass",
+    "mass_rank",
+    "drop_cost",
+    "swap_margin",
+    "joint_support",
+    "residual_gain",
+    "multi_fraction",
+    "multi_n",
+    "mean_span"
+  ],
+  "params": {
+    "learning_rate": 0.08,
+    "max_iter": 65,
+    "max_leaf_nodes": 9,
+    "l2_regularization": 2,
+    "min_samples_leaf": 25,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "train_sha256": "cfe120502744d49820db0cb981e800d9f0a60e6f04c37b8c204002db2081011f",
+  "files": {
+    "sites.json": "a13066476802a5a072be61420d65ba1095f41b99c0ad8a941a483597db708015",
+    "z.json": "c03e26faaa54890596b479a76879878c6e2b1f6babb57700956a5d2038db801b"
+  }
+}

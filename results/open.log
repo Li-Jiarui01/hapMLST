@@ -1,0 +1,8 @@
+PASS salmonella 7 full + partial indexed BAM
+PASS mitis 7 full + partial indexed BAM
+PASS sepid 7 full + partial indexed BAM
+PASS paer 7 full + partial indexed BAM
+PASS kox 7 full + partial indexed BAM
+PASS ecoli8 8 full + partial indexed BAM
+PASS toy FASTQ linked
+PASS root switch, forced modes, empty, bad scheme, checksum and invalid reference

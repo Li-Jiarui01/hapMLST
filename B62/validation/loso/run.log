@@ -1,0 +1,16 @@
+recompute 1100
+cv_0 1807 452
+cv_1 1807 452
+cv_2 1807 452
+cv_3 1807 452
+cv_4 1808 451
+locked 1151 1080
+cv_omit_ecoli 1499 760
+locked_omit_ecoli 730 330
+cv_omit_kpn 1759 500
+locked_omit_kpn 909 250
+cv_omit_efae 1759 500
+locked_omit_efae 907 250
+cv_omit_sau 1760 499
+locked_omit_sau 907 250
+PASS 4419 paired rows, 1080 + 1080 locked controls verified

@@ -1,0 +1,44 @@
+{
+  "Klebsiella_oxytoca": {
+    "sha256": "9922031d71f7c9bb7b41e38f69be2b2e043a5ae92228748cdc223ec3d0e342b7",
+    "reference": "88e9fd0567441be4a2bc17c84f46e32c00c3a698a40d7a6e3417ba1735f049c2",
+    "n_labels": 648,
+    "n_positions": 858,
+    "n_loci": 7
+  },
+  "Pseudomonas_aeruginosa": {
+    "sha256": "b60f3f9b444672d71f7c8822731eee49f7440dd0cbb6eb042ab5db2d8e600923",
+    "reference": "627329c9b275ef921e0d189e2f7678fb73010613e176790bcc21241295317f63",
+    "n_labels": 5153,
+    "n_positions": 2232,
+    "n_loci": 7
+  },
+  "Salmonella_enterica": {
+    "sha256": "fbd362b3a891739043fd5eaa7ae1a622b717f01ba7541d77fed2bbc353d22c99",
+    "reference": "5f638e06dddfdc34112ffd44f4133caae94f857beff26cfb7c38e2d0c0ac8140",
+    "n_labels": 11140,
+    "n_positions": 4224,
+    "n_loci": 7
+  },
+  "Staphylococcus_epidermidis": {
+    "sha256": "bd6559264a67af3ab41b10242789c8635d8a03ab3f78b2e33c4f23df76c912d0",
+    "reference": "f523fcd2c08065f303747e5d45c80a41919d62e70e89c9fc5da774610a33349a",
+    "n_labels": 1253,
+    "n_positions": 573,
+    "n_loci": 7
+  },
+  "Streptococcus_mitis": {
+    "sha256": "f6e89adb86f959ada13e1d6335b255093171794026ae8afcd7f2c8cb31f7fbca",
+    "reference": "5b8a1570183e23b939c2bdf194bbe34b40c4661571945a3e4bce8c94b1520379",
+    "n_labels": 260,
+    "n_positions": 1479,
+    "n_loci": 7
+  },
+  "Escherichia_coli": {
+    "sha256": "f65e015477c9f4ab8ed09cbdeb66813b4ce05bd06e63d8565d098be98d7a1398",
+    "reference": "0d9abfbc1ea302d58e491bbc956880e66391834f702f5c7a73305c52f4074d90",
+    "n_labels": 2114,
+    "n_positions": 2769,
+    "n_loci": 8
+  }
+}

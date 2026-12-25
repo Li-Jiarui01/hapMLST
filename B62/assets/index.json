@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "expand.py": "60d6fc651a68760575cb39a2f1800ebef62f11a86702b3263c415362d0c6fe06",
+    "joint.py": "b71a26d00de0fde15b18dc44dc3e950ed6c6da763b05b61e65592225d9d79c24",
+    "quantify.py": "de9375f73fa9ffcc7b3cf194ad4d25fc502b05230c03ffdccc2a04eb8b02a6b6"
+  },
+  "species": {
+    "ecoli": {
+      "code": "Escherichia_coli_achtman",
+      "asset_sha256": "74369fcaa04495da5ba3c15178ee6a1bf6066131c4c8c41d69d17717ad9af20d",
+      "matrix_sha256": "cda475a3a4d4e9a216ebec6520401319eaf0edf5b1961a3d0ca1200abab1e115",
+      "pos_sha256": "8112031dda7037616579b4db765b905acfbcfe2743886055b1aab839f0a5760a",
+      "n_labels": 16242,
+      "n_positions": 4693
+    },
+    "kpn": {
+      "code": "Klebsiella_pneumoniae",
+      "asset_sha256": "3cb09938fb88494d219065f7b65ee255525f64a0b00ff03eb949c3595abac55b",
+      "matrix_sha256": "ca6c045b3ec538c27bff78397b0788b2ca1bf2d666d851d5edb77499133b0916",
+      "pos_sha256": "f11813ac6d85cd71de2dc03a16f67f085d9630a97526686181961e51f960a0a9",
+      "n_labels": 8081,
+      "n_positions": 2654
+    },
+    "efae": {
+      "code": "Enterococcus_faecium",
+      "asset_sha256": "8aae453e44192ad89cb319a45cb9abe2e8dae48067f28c6b2f88344beb499586",
+      "matrix_sha256": "4705907116f1a01dc702cd62888eb515a4c54f25e55732331c98b0ce2cc3ad22",
+      "pos_sha256": "07106efe5cf341b4e7faf955102564f53a2b52f261a345eba4dd33803264fa33",
+      "n_labels": 2755,
+      "n_positions": 1529
+    },
+    "sau": {
+      "code": "Staphylococcus_aureus",
+      "asset_sha256": "e8e9decdb2646a05f3db88e4616a4d5dc1f5b49a6c8e9b66357979b50d5395bb",
+      "matrix_sha256": "572c4ee9e9d4c027142a0500d62550c5d45d12a28217bc9ff514e6bb295a6f07",
+      "pos_sha256": "b161acb078c79d96fc4371b541d6bff48a10735dcfd2b4e8b091964438a29435",
+      "n_labels": 9503,
+      "n_positions": 4051
+    }
+  }
+}

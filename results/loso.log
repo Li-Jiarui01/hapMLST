@@ -1,0 +1,32 @@
+sklearn 1.0.2 {'learning_rate': 0.08, 'max_iter': 65, 'max_leaf_nodes': 9, 'l2_regularization': 2, 'min_samples_leaf': 25, 'early_stopping': False, 'random_state': 42}
+loaded /datapool/home/lijr/hapMLST_link_20261223/archive_features 2259
+Verified original fixed inputs 1151
+fit test ecoli sites 730 330 559a210ae7
+fit test kpn sites 909 250 6960fd5fe6
+fit test efae sites 907 250 81c90e73a9
+fit test ecoli z 730 330 47a11f9bb7
+fit test efae z 907 250 3e81ba7c83
+fit test sau sites 907 250 9c42987242
+fit test kpn z 909 250 9d0795b7ee
+fit test sau z 907 250 abb7e5750d
+fit test pooled sites 1151 1080 a269525be6
+fit test pooled z 1151 1080 2005cb3d20
+fit cv ecoli sites 1499 760 ec7437e174
+fit cv ecoli z 1499 760 c4d65719ec
+fit cv efae sites 1759 500 ae70c6cefe
+fit cv efae z 1759 500 dc3c65c235
+fit cv kpn sites 1759 500 e85ad99aee
+fit cv kpn z 1759 500 69f8b041fc
+fit cv sau sites 1760 499 5b59eff785
+fit cv sau z 1760 499 c2a731e8cb
+fit cv 0 sites 1807 452 04d27c8418
+fit cv 0 z 1807 452 908db6a6fe
+fit cv 1 sites 1807 452 ce951c15ea
+fit cv 1 z 1807 452 e7c33b9169
+fit cv 2 sites 1807 452 3cfd16031b
+fit cv 2 z 1807 452 e52d593b52
+fit cv 3 sites 1807 452 c9a438cd10
+fit cv 3 z 1807 452 2f3a113bff
+fit cv 4 sites 1808 451 6dbe0e28ff
+fit cv 4 z 1808 451 4983ae4140
+PASS paired 3339

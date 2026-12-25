@@ -1,0 +1,9 @@
+holdout B 1080 rankdef 8 nearzero 5 maxgap 1.500152890798745e-09 highgap 0 sumdiff 34
+holdout C 1080 rankdef 14 nearzero 16 maxgap 6.8138450437515985e-09 highgap 0 sumdiff 34
+holdout Paper_refit 1080 rankdef 105 nearzero 38 maxgap 1.1856536863419365e-08 highgap 0 sumdiff 34
+holdout Paper 1080 rankdef 0 nearzero 0 maxgap nan highgap 0 sumdiff 34
+cv B 2259 rankdef 9 nearzero 24 maxgap 1.6871355423830892e-09 highgap 0 sumdiff 80
+cv C 2259 rankdef 16 nearzero 32 maxgap 1.4501460032789737e-09 highgap 0 sumdiff 80
+cv Paper_refit 2259 rankdef 224 nearzero 232 maxgap 1.1856536863419365e-08 highgap 0 sumdiff 80
+cv Paper 2259 rankdef 0 nearzero 0 maxgap nan highgap 0 sumdiff 80
+complete

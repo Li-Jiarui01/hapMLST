@@ -1,0 +1,10 @@
+Versions 3.7.7 (default, Mar 23 2020, 22:36:06) 
+[GCC 7.3.0] 1.21.6 1.7.3 1.0.2
+frozen split 1151 1080 Counter({('ecoli', 10): 244, ('efae', 10): 244, ('sau', 10): 244, ('kpn', 10): 242, ('ecoli', 50): 79, ('ecoli', 15): 49, ('ecoli', 30): 49})
+locked matches 1080
+saved holdout
+cv 0 452
+cv 1 452
+cv 2 452
+cv 3 452
+cv 4 451

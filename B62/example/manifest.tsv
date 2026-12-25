@@ -1,0 +1,5 @@
+sample	species	path
+Asym_10-90PC_100x_rep1	ecoli	ecoli.npz
+Asym_10-90PC_100x_rep1	ecoli	partial
+Asym_10-90PC_100x_rep1	ecoli	zero
+other_species	missing_reference_demo	-

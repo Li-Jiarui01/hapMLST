@@ -1,0 +1,11 @@
+exported {'id': 'locked/general', 'species': 'pooled', 'scope': 'locked', 'n_samples': 1151, 'n_rows': 114440, 'n_features': 62, 'depths': {'50': 79, '10': 974, '15': 49, '30': 49}}
+exported {'id': 'locked/weighted_ecoli', 'species': 'ecoli', 'scope': 'locked', 'n_samples': 421, 'n_rows': 43377, 'n_features': 62, 'depths': {'50': 79, '10': 244, '15': 49, '30': 49}}
+exported {'id': 'locked/weighted_kpn', 'species': 'kpn', 'scope': 'locked', 'n_samples': 242, 'n_rows': 25174, 'n_features': 62, 'depths': {'10': 242}}
+exported {'id': 'locked/weighted_efae', 'species': 'efae', 'scope': 'locked', 'n_samples': 244, 'n_rows': 22834, 'n_features': 62, 'depths': {'10': 244}}
+exported {'id': 'locked/weighted_sau', 'species': 'sau', 'scope': 'locked', 'n_samples': 244, 'n_rows': 23055, 'n_features': 62, 'depths': {'10': 244}}
+exported {'id': 'full/general', 'species': 'pooled', 'scope': 'full', 'n_samples': 2259, 'n_rows': 250749, 'n_features': 62, 'depths': {'100': 1030, '50': 80, '10': 999, '15': 50, '20': 50, '30': 50}}
+exported {'id': 'full/weighted_ecoli', 'species': 'ecoli', 'scope': 'full', 'n_samples': 760, 'n_rows': 81100, 'n_features': 62, 'depths': {'100': 280, '50': 80, '10': 250, '15': 50, '20': 50, '30': 50}}
+exported {'id': 'full/weighted_kpn', 'species': 'kpn', 'scope': 'full', 'n_samples': 500, 'n_rows': 60804, 'n_features': 62, 'depths': {'100': 250, '10': 250}}
+exported {'id': 'full/weighted_efae', 'species': 'efae', 'scope': 'full', 'n_samples': 500, 'n_rows': 55696, 'n_features': 62, 'depths': {'100': 250, '10': 250}}
+exported {'id': 'full/weighted_sau', 'species': 'sau', 'scope': 'full', 'n_samples': 499, 'n_rows': 53149, 'n_features': 62, 'depths': {'100': 250, '10': 249}}
+SUCCESS

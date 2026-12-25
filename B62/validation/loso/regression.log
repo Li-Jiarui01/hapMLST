@@ -1,0 +1,6 @@
+ecoli Asym_1-99PC_100x_rep1 PASS 24
+efae Asym_10-90PC_100x_rep1 PASS 48
+kpn Asym_10-90PC_100x_rep1 PASS 72
+sau Asym_10-90PC_100x_rep1 PASS 96
+manifest rows retained 11 of 11 including invalid, missing reference and empty rows
+PASS synthetic input, zero, invalid, mismatched reference, partial positions and batch denominator

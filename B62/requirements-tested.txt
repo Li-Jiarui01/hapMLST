@@ -1,0 +1,7 @@
+# Python 3.7.7 on fat04
+numpy==1.21.6
+scipy==1.7.3
+threadpoolctl==3.1.0
+# Extra packages for loading native joblib or reproducing the export
+scikit-learn==1.0.2
+joblib==1.3.2

@@ -1,0 +1,9 @@
+PASS salmonella Salmonella_enterica 7 loci, full + missing locus
+PASS mitis Streptococcus_mitis 7 loci, full + missing locus
+PASS sepid Staphylococcus_epidermidis 7 loci, full + missing locus
+PASS paer Pseudomonas_aeruginosa 7 loci, full + missing locus
+PASS kox Klebsiella_oxytoca 7 loci, full + missing locus
+PASS ecoli8 Escherichia_coli 8 loci, full + missing locus
+PASS toy4 toy4 4 loci, full + missing locus
+PASS manifest, reference_missing, general default, weighted routing
+PASS malformed reference retained as input_error
