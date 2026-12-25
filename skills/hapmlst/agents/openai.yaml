@@ -1,0 +1,4 @@
+interface:
+  display_name: "hapMLST"
+  short_description: "Run frozen hapMLST and audit ST calls in single or batch mode"
+  default_prompt: "Use $hapmlst to check the sample sheet, run hapMLST in auto mode and report calls, unresolved samples and failures."
